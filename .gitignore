@@ -1,0 +1,60 @@
+# --- Python Boilerplate ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments (CRITICAL) ---
+# Never upload your libraries
+venv/
+env/
+.env
+.venv
+miniconda3/
+anaconda3/
+
+# --- IDE Settings ---
+# Ignore PyCharm and VS Code config files
+.idea/
+.vscode/
+*.swp
+Research_paper/
+data/
+Videos/
+Miscellaneous/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- DATASETS (THE MOST IMPORTANT PART) ---
+# Ignore everything in the data folder
+data/*
+# ...but keep the folder itself (if you add a .gitkeep file later)
+!data/.gitkeep
+
+# --- File Extension Safety Net ---
+# Just in case you save data outside the data folder
+*.csv
+*.txt
+*.zip
+*.tar.gz
+*.rar
+*.mid
+*.midi
+*.wav
+*.mp3
+*.flac
+*.png
+*.jpg
+*.jpeg
+
+# --- Model Files ---
+# Ignore trained models (usually too big)
+*.pkl
+*.h5
+*.pt
+*.pth
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
